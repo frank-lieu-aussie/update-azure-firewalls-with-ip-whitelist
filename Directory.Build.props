@@ -1,0 +1,9 @@
+<Project>
+  <!-- Every project builds straight into its own bin folder: no Debug, Release or
+       target-framework sub-folders. A project may still override OutputPath itself. -->
+  <PropertyGroup>
+    <OutputPath>bin\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+  </PropertyGroup>
+</Project>
